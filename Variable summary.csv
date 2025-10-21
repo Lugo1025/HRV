@@ -1,0 +1,95 @@
+VARIABLE,DESCRIPTION,MEAN,"STANDARD 
+DEVIATION",MIN.,MAX.
+Mean RR,"Mean of all normal-to-normal (NN) 
+intervals in milliseconds",716.606,251.819,439,3013
+Mean HR,"Mean heart rate over the period 
+of analysis in beats per minute",89.372,19.926,20,137
+Min HR,"Minimum heart rate recorded 
+during the sample (bpm)",54.889,20.241,3,103
+Max HR,"Maximum heart rate recorded 
+during the sample (bpm)",101.144,20.434,48,148
+SDNN,"Standard deviation of all NN 
+intervals (ms)",102.468,170.953,3.7,1732.9
+RMSSD,"Root mean square of successive 
+differences between NN intervals (ms)",137.299,244.481,6.4,2629.9
+NN50,"Number of pairs of successive 
+NN intervals differing by more than 50 ms",64.658,104.46,1,654
+pNN50,"Proportion of NN50 divided by total 
+number of NN intervals (\%)",8.502,14.304,0.05,77.53
+HRV Triang. Index,"HRV triangular index a geometric 
+measure of overall HRV",5.26,5.102,1.23,35.11
+TINN,"Triangular interpolation of NN 
+interval histogram (ms)",1301.082,1398.657,24,7576
+Stress Index,"Index reflecting sympathetic 
+activity and stress level",9.541,8.401,0.7,47.5
+SD1,"Standard deviation of instantaneous 
+beat-to-beat variability from Poincaré plot (ms)",97.220,173.655,4.6,1870.1
+SD2,"Standard deviation of long-term variability
+from Poincaré plot (ms)",105.902,169.882,2.6,1603
+SD2/SD1,"Ratio of SD2 to SD1 balance of 
+short- and long-term HRV",1.1551,0.357,0.466,2.696
+ApEn,"Approximate entropy; measures signal
+complexity or irregularity",0.716,0.494,0.012,1.593
+SampEn,"Sample entropy more robust entropy 
+measure of time series complexity",0.708,0.638,0.003,2.113
+DFA Alpha1,"Detrended Fluctuation Analysis short-term
+scaling exponent (4–16 beats)",0.716,0.312,0.13,1.893
+DFA Alpha2,"Detrended Fluctuation Analysis long-term
+scaling exponent (\textgreater{}16 beats)",0.551,0.313,-0.37,1.565
+Peak Frequency VLF,"Frequency (in Hz) at which the power within
+the Very Low Frequency (VLF) band is maxima,
+typically in the range of 0.00–0.04 Hz",0.035,0.004,0.023,0.04
+Power VLF,"Absolute power within the VLF
+band of the heart rate variability spectrum",4176.103,36760.092,1,430902
+Power (log) VLF,"Logarithmic transformation of the absolute 
+power in the VLF band",3.421,2.356,0.009,12.974
+Power (\%) VLF,"Percentage contribution of the VLF power to the 
+total spectral power (VLF + LF + HF)",7.917,8.567,0.17,40.39
+Peak Frequency LF,"Frequency (in Hz) at which the power spectral
+density peaks within the Low Frequency (LF) band,
+typically defined as 0.04–0.15 Hz",0.08,0.035,0.04,0.15
+Power LF,Absolute power within the LF band,11849.572,77485.943,1,902044
+Power (log) LF,"Logarithmic transformation of the absolute 
+power in the LF band",4.945,2.973,0.081,13.712
+Power (\%) LF,"Percentage contribution of the LF power to the
+total spectral power",33.889,16.039,3.12,76.23
+Power (n.u.) LF,Normalized units of LF power:((LF/(HF+LF))*100),37.799,19.546,3.15,87.74
+Peak Frequency HF,"Frequency (in Hz) at which the power spectral 
+density reaches its maximum within the 
+High Frequency (HF) band, typically between 
+0.15–0.40 Hz",0.271,0.081,0.15,0.4
+Power HF,Absolute power in the HF band,6201.241,18685.703,1,125767
+Power (log) HF,"Logarithmic transformation of the absolute
+power in the HF band",5.352,2.832,0.343,11.742
+Power (\%) HF,"Percentage contribution of the HF power to the
+total spectral power",57.852,20.525,8.62,94.91
+Power (n.u.) HF,HF power expressed in normalized units:((HF/(HF+LF))*100),61.83,19.474,12.23,95.69
+Total Power,"Sum of spectral power across all frequency bands—
+VLF, LF, and HF—typically measured in 
+milliseconds squared (ms2)",22235.786,127059.566,2,1458945
+Total Power (log),Logarithmic transformation of the Total power,5.987,2.88,0.411,14.193
+LF/HF Ratio,"Commonly used index in HRV analysis that reflects the 
+balance between sympathetic and parasympathetic activity",0.9,1.078,0.033,7.172
+PNS Index,"Parasympathetic Nervous System index
+derived from time-domain and nonlinear variables",1.789,7.349,-3.24,78.56
+SNS Index,"Sympathetic Nervous System index derived from 
+HR, stress, and SD2 values",1.447,1.99,-4.49,7.94
+Age,Chronological age of the patient in years,34.441,9.292,20,64
+CD4,"CD4+ T lymphocyte count, measured in 
+cells per microliter (cells/µL) of blood",54.248,94.452,1,614
+PAFI,"Pa$0_2$/Fi$0_2$ ratio, also known as the oxygenation index. 
+It is calculated by dividing the arterial oxygen partial 
+pressure (Pa$0_2$) by the fraction of inspired oxygen (Fi$0_2$)",162.784,69.367,19.6,447.5
+SOFA,"Sequential Organ Failure Assessment score, a 
+clinical tool used to assess the extent of a patient’s 
+organ dysfunction",7.013,4.005,1,19
+Leucos,"Leukocyte count(white blood cell count), measured in 
+cells per microliter (cells/µL)",8.189,4.467,0.1,26.2
+PLAQ,"Platelet count,measured in platelets per microliter 
+(platelets/µL)",217465.441,137091.651,7,901000
+CREAT,"Serum creatinine concentration,measured in milligrams
+per deciliter (mg/dL)",1.018,0.932,0.19,10.06
+Days RICU,"Number of days the patient spent in the Respiratory 
+Intensive Care Unit(RICU)",11.882,9.684,1,55
+Survival,"Vital outcome of the patient at the end of the RICU stay. 
+It is a binary variable, coded as 0 for survival and 1 for death",0.268,0.444,0,1
