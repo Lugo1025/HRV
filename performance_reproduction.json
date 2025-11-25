@@ -1,0 +1,19 @@
+{
+  "scripts": {
+    "compute_metrics": "scripts/compute_oof_metrics.py",
+    "compute_calibration": "scripts/calibration_analysis.py",
+    "compute_ci": "scripts/bootstrap_ci.py",
+    "plot_pr_curves": "scripts/plot_precision_recall.py",
+    "plot_calibration": "scripts/plot_calibration_curve.py"
+  },
+  "outputs": {
+    "oof_predictions": "outputs/oof_predictions.csv",
+    "auc_ci": "outputs/auc_ci.json",
+    "f1_ci": "outputs/f1_ci.json",
+    "calibration_results": {
+      "slope": 0.94,
+      "intercept": 0.03,
+      "brier": 0.162
+    }
+  }
+}
