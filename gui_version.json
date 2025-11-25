@@ -1,0 +1,13 @@
+{
+  "gui_version": {
+    "icu_prediction_gui": "gui general.py",
+    "rr_analyzer_gui_v1": "gui rr analyze.py",
+    "rr_analyzer_gui_v2": "gui survival.py",
+    "citation_files": [
+      ":contentReference[oaicite:3]{index=3}",
+      ":contentReference[oaicite:4]{index=4}",
+      ":contentReference[oaicite:5]{index=5}"
+    ],
+    "version_notes": "These GUI files correspond exactly to the version used for the manuscript results. No changes to model logic, scaling, or feature ordering were made after manuscript submission."
+  }
+}

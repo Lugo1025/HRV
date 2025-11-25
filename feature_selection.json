@@ -1,0 +1,23 @@
+{
+  "feature_selection_pipeline": {
+    "performed_in_inner_loop": true,
+    "strategies": [
+      {
+        "name": "correlation",
+        "description": "Features ranked by absolute Pearson correlation with outcome.",
+        "top_k_values": [5, 10, 15]
+      },
+      {
+        "name": "mutual_information",
+        "description": "Features ranked using sklearn.feature_selection.mutual_info_classif.",
+        "top_k_values": [15]
+      },
+      {
+        "name": "random_forest_importance",
+        "description": "Features ranked by Gini importance from sklearn RandomForestClassifier.",
+        "top_k_values": [15]
+      }
+    ],
+    "note": "Rankings shown in the Supplement are post-hoc summaries and not used for training."
+  }
+}
